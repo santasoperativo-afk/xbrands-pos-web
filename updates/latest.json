@@ -1,0 +1,23 @@
+{
+  "version": "0.28.0",
+  "notes": "v0.28.0: modelo de la sucursal (con comedor, food court / solo para llevar, con o sin domicilio)",
+  "pub_date": "2026-12-04T04:44:15.463Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRK1gwVlZUVG5jUEswRk9ISG5wTFIvd0VtSU40NlFKcytDMjNuTzJ3ZlduZkRkT0ZteVRKVVA3M3Y1YWR2RGVsVVordE45OFZCNG15NmpDU1BMV1NSTjR5NjdWdDJPZHdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzU5MTMxCWZpbGU6WCBCcmFuZHMgUE9TXzAuMjguMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yOC4wCmVXR1BZeWRvanhqTitxek1VYmlOYmZwYzR3U3pTUG52VGl4NlNmK01yN3Y4WFgyOUJrZU9nR3hhQWdVVTlXTnkrNVF3TDZhTWtVbVk0N0dFRHg3TkN3PT0K",
+      "url": "https://santasoperativo-afk.github.io/xbrands-pos-web/updates/XBrandsPOS_0.28.0_setup.exe"
+    },
+    "darwin-aarch64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRK1gwVlZUVG5jUEhNWWkwR1VBRGNINHhDbkxFT2xWaHhnSVNiQ003QW5iOWRFMU9VVFJBR0Rud0lwMEdsQ2thQXRneXc4Slo1WjAxR3pzOGV5QVpBeGltbHphQjNxY1FzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzU4OTY4CWZpbGU6WCBCcmFuZHMgUE9TLmFwcC50YXIuZ3oJdmVyc2lvbjowLjI4LjAKYi93VmlGZkRDL3N1bEovc3lzN0Q3d2dNUlQwRHRsblBQbDh2Ujl6aHg5QVZETTBzZ2ptbkRlUCs5dDVEWjhpUmxxcHdsL2d2UFlOVTYvbURBZGorQnc9PQo=",
+      "url": "https://santasoperativo-afk.github.io/xbrands-pos-web/updates/XBrandsPOS_0.28.0_mac.app.tar.gz"
+    },
+    "darwin-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRK1gwVlZUVG5jUEhNWWkwR1VBRGNINHhDbkxFT2xWaHhnSVNiQ003QW5iOWRFMU9VVFJBR0Rud0lwMEdsQ2thQXRneXc4Slo1WjAxR3pzOGV5QVpBeGltbHphQjNxY1FzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzU4OTY4CWZpbGU6WCBCcmFuZHMgUE9TLmFwcC50YXIuZ3oJdmVyc2lvbjowLjI4LjAKYi93VmlGZkRDL3N1bEovc3lzN0Q3d2dNUlQwRHRsblBQbDh2Ujl6aHg5QVZETTBzZ2ptbkRlUCs5dDVEWjhpUmxxcHdsL2d2UFlOVTYvbURBZGorQnc9PQo=",
+      "url": "https://santasoperativo-afk.github.io/xbrands-pos-web/updates/XBrandsPOS_0.28.0_mac.app.tar.gz"
+    }
+  },
+  "android": {
+    "version": "0.28.0",
+    "url": "https://santasoperativo-afk.github.io/xbrands-pos-web/descargas/XBrandsPOS.apk"
+  }
+}
