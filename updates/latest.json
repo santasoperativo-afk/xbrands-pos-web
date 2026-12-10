@@ -1,0 +1,23 @@
+{
+  "version": "0.29.0",
+  "notes": "v0.29.0: registro electrónico de jornada (LFT art. 132 fr. XXXIV, obligatorio desde 1-ene-2027)",
+  "pub_date": "2026-12-10T22:15:09.054Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRK1gwVlZUVG5jUEliWkdBNzNCaXlVbkNKQXpGd1Z6OW9VZnJrMHY2RjVuMFJ4MjZrUU5tV0FRaDNNMExiZXFBZVpaTE9iNDVuUW1YVktvcGhLYXU0SUZlZHExbHU4cWdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTQwNTc4CWZpbGU6WCBCcmFuZHMgUE9TXzAuMjkuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yOS4wCnpDR1o2bjhyZWVxR0R6cElyZUgrMzNqMUhFdVlLTWZKNTdaWjgzR3JHS0N4ekVUbUsxaHVXTHFWVlRZbFBGTUJvYW9Vd2hnc05rOFFnTWVocDU4a0J3PT0K",
+      "url": "https://santasoperativo-afk.github.io/xbrands-pos-web/updates/XBrandsPOS_0.29.0_setup.exe"
+    },
+    "darwin-aarch64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRK1gwVlZUVG5jUEppZS9kZ1FmT29tN2lMRFpYdWw5RzZaS2VUSmE4QjRERWRLZnFKM1JPZ0JDaHhDaGhBb291SDhFRWN1V0x6QXhhZUQ2VXBpMTN4L0hqb1QweDlkZHc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTQwNDEyCWZpbGU6WCBCcmFuZHMgUE9TLmFwcC50YXIuZ3oJdmVyc2lvbjowLjI5LjAKRzFvMlZoNitubFN3N1dCWktZMnA2ekRLREdTODN2a2t1WGNrZkV5WWJIMUR0ZTVJWnI1RGFnUGdqQTcyOVhUUHpqTWpJUTBqTjdjWGNTUkRaVFg2QXc9PQo=",
+      "url": "https://santasoperativo-afk.github.io/xbrands-pos-web/updates/XBrandsPOS_0.29.0_mac.app.tar.gz"
+    },
+    "darwin-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRK1gwVlZUVG5jUEppZS9kZ1FmT29tN2lMRFpYdWw5RzZaS2VUSmE4QjRERWRLZnFKM1JPZ0JDaHhDaGhBb291SDhFRWN1V0x6QXhhZUQ2VXBpMTN4L0hqb1QweDlkZHc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTQwNDEyCWZpbGU6WCBCcmFuZHMgUE9TLmFwcC50YXIuZ3oJdmVyc2lvbjowLjI5LjAKRzFvMlZoNitubFN3N1dCWktZMnA2ekRLREdTODN2a2t1WGNrZkV5WWJIMUR0ZTVJWnI1RGFnUGdqQTcyOVhUUHpqTWpJUTBqTjdjWGNTUkRaVFg2QXc9PQo=",
+      "url": "https://santasoperativo-afk.github.io/xbrands-pos-web/updates/XBrandsPOS_0.29.0_mac.app.tar.gz"
+    }
+  },
+  "android": {
+    "version": "0.29.0",
+    "url": "https://santasoperativo-afk.github.io/xbrands-pos-web/descargas/XBrandsPOS.apk"
+  }
+}
